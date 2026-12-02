@@ -124,8 +124,8 @@ path.combo {
 }
 /* End Tabler Icons Cleanup */
 </style>
-<g transform="translate(30, 0)" class="layer-WinBase">
-<text x="0" y="28" class="label" id="WinBase">WinBase:</text>
+<g transform="translate(30, 0)" class="layer-winbase">
+<text x="0" y="28" class="label" id="winbase">winbase:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -254,8 +254,8 @@ path.combo {
 </g>
 <g transform="translate(230, 213) rotate(15.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#WinSym">
-<text x="0" y="0" class="key tap layer-activator">WinSym</text>
+<a href="#winsym">
+<text x="0" y="0" class="key tap layer-activator">winsym</text>
 </a></g>
 <g transform="translate(295, 224) rotate(30.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
@@ -270,8 +270,8 @@ path.combo {
 <g transform="translate(498, 213) rotate(-15.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">BSPC</text>
-<a href="#WinNav">
-<text x="0" y="24" class="key hold layer-activator">WinNav</text>
+<a href="#winnav">
+<text x="0" y="24" class="key hold layer-activator">winnav</text>
 </a></g>
 <g transform="translate(560, 205)" class="key keypos-35">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -291,8 +291,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 331)" class="layer-WinNav">
-<text x="0" y="28" class="label" id="WinNav">WinNav:</text>
+<g transform="translate(30, 331)" class="layer-winnav">
+<text x="0" y="28" class="label" id="winnav">winnav:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -455,8 +455,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 661)" class="layer-WinSym">
-<text x="0" y="28" class="label" id="WinSym">WinSym:</text>
+<g transform="translate(30, 661)" class="layer-winsym">
+<text x="0" y="28" class="label" id="winsym">winsym:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -613,8 +613,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 992)" class="layer-WinFunc">
-<text x="0" y="28" class="label" id="WinFunc">WinFunc:</text>
+<g transform="translate(30, 992)" class="layer-winfunc">
+<text x="0" y="28" class="label" id="winfunc">winfunc:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -714,14 +714,14 @@ path.combo {
 </g>
 <g transform="translate(252, 154)" class="key keypos-24">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Mouse">
-<text x="0" y="0" class="key tap layer-activator">Mouse</text>
+<a href="#mouse">
+<text x="0" y="0" class="key tap layer-activator">mouse</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(476, 154)" class="key keypos-25">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#System">
-<text x="0" y="0" class="key tap layer-activator">System</text>
+<a href="#system">
+<text x="0" y="0" class="key tap layer-activator">system</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(532, 147)" class="key keypos-26">
@@ -772,8 +772,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1323)" class="layer-MacBase">
-<text x="0" y="28" class="label" id="MacBase">MacBase:</text>
+<g transform="translate(30, 1323)" class="layer-macbase">
+<text x="0" y="28" class="label" id="macbase">macbase:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -902,8 +902,8 @@ path.combo {
 </g>
 <g transform="translate(230, 213) rotate(15.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#MacSym">
-<text x="0" y="0" class="key tap layer-activator">MacSym</text>
+<a href="#macsym">
+<text x="0" y="0" class="key tap layer-activator">macsym</text>
 </a></g>
 <g transform="translate(295, 224) rotate(30.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
@@ -918,8 +918,8 @@ path.combo {
 <g transform="translate(498, 213) rotate(-15.0)" class="key keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">BSPC</text>
-<a href="#MacNav">
-<text x="0" y="24" class="key hold layer-activator">MacNav</text>
+<a href="#macnav">
+<text x="0" y="24" class="key hold layer-activator">macnav</text>
 </a></g>
 <g transform="translate(560, 205)" class="key keypos-35">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -939,8 +939,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1653)" class="layer-MacNav">
-<text x="0" y="28" class="label" id="MacNav">MacNav:</text>
+<g transform="translate(30, 1653)" class="layer-macnav">
+<text x="0" y="28" class="label" id="macnav">macnav:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1107,8 +1107,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1984)" class="layer-MacSym">
-<text x="0" y="28" class="label" id="MacSym">MacSym:</text>
+<g transform="translate(30, 1984)" class="layer-macsym">
+<text x="0" y="28" class="label" id="macsym">macsym:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1265,8 +1265,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2315)" class="layer-MacFunc">
-<text x="0" y="28" class="label" id="MacFunc">MacFunc:</text>
+<g transform="translate(30, 2315)" class="layer-macfunc">
+<text x="0" y="28" class="label" id="macfunc">macfunc:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1368,14 +1368,14 @@ path.combo {
 </g>
 <g transform="translate(252, 154)" class="key keypos-24">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#Mouse">
-<text x="0" y="0" class="key tap layer-activator">Mouse</text>
+<a href="#mouse">
+<text x="0" y="0" class="key tap layer-activator">mouse</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(476, 154)" class="key keypos-25">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#System">
-<text x="0" y="0" class="key tap layer-activator">System</text>
+<a href="#system">
+<text x="0" y="0" class="key tap layer-activator">system</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(532, 147)" class="key trans keypos-26">
@@ -1420,8 +1420,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2645)" class="layer-Mouse">
-<text x="0" y="28" class="label" id="Mouse">Mouse:</text>
+<g transform="translate(30, 2645)" class="layer-mouse">
+<text x="0" y="28" class="label" id="mouse">mouse:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1538,14 +1538,14 @@ path.combo {
 </g>
 <g transform="translate(230, 213) rotate(15.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#MacBase">
-<text x="0" y="0" class="key tap layer-activator">MacBase</text>
+<a href="#macbase">
+<text x="0" y="0" class="key tap layer-activator">macbase</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(295, 224) rotate(30.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
-<a href="#WinBase">
-<text x="0" y="0" class="key tap layer-activator">WinBase</text>
+<a href="#winbase">
+<text x="0" y="0" class="key tap layer-activator">winbase</text>
 </a><text x="0" y="38" class="key hold">toggle</text>
 </g>
 <g transform="translate(433, 224) rotate(-30.0)" class="key keypos-33">
@@ -1568,8 +1568,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2976)" class="layer-System">
-<text x="0" y="28" class="label" id="System">System:</text>
+<g transform="translate(30, 2976)" class="layer-system">
+<text x="0" y="28" class="label" id="system">system:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 49)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1684,14 +1684,14 @@ path.combo {
 </g>
 <g transform="translate(230, 213) rotate(15.0)" class="key keypos-31">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#MacBase">
-<text x="0" y="0" class="key tap layer-activator">MacBase</text>
+<a href="#macbase">
+<text x="0" y="0" class="key tap layer-activator">macbase</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(295, 224) rotate(30.0)" class="key keypos-32">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
-<a href="#WinBase">
-<text x="0" y="0" class="key tap layer-activator">WinBase</text>
+<a href="#winbase">
+<text x="0" y="0" class="key tap layer-activator">winbase</text>
 </a><text x="0" y="38" class="key hold">toggle</text>
 </g>
 <g transform="translate(433, 224) rotate(-30.0)" class="key trans keypos-33">
