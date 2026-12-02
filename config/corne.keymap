@@ -225,7 +225,7 @@
     keymap {
         compatible = "zmk,keymap";
 
-        Base {
+        base {
             display-name = "Base";
             bindings = <
                 &kp Q  &kp W  &kp E         &kp R        &kp T              &kp Y          &kp U         &kp I      &kp O    &kp P
@@ -235,7 +235,7 @@
             >;
         };
 
-        Nav {
+        nav {
             display-name = "Nav";
             bindings = <
                 &kp N1         &kp N2         &kp N3        &kp N4    &kp N5       &kp N6        &kp N7        &kp N8      &kp N9      &kp N0
@@ -245,7 +245,7 @@
             >;
         };
 
-        Symbols {
+        symbols {
             display-name = "Symbols";
             bindings = <
                 &kp EXCL  &kp AT      &kp HASH   &kp DLLR   &kp PRCNT    &kp CARET  &kp AMPS  &kp STAR  &kp LPAR  &kp RPAR
@@ -255,7 +255,7 @@
             >;
         };
 
-        Functions {
+        functions {
             display-name = "Functions";
             bindings = <
                 &kp F1  &kp F2     &kp F3   &kp F4  &kp F5       &kp F6      &kp F7         &kp F8          &kp F9            &kp F10
@@ -265,7 +265,7 @@
             >;
         };
 
-        Mac {
+        mac {
             display-name = "Mac";
             bindings = <
                 &kp Q  &kp W  &kp E         &kp R       &kp T              &kp Y          &kp U            &kp I      &kp O    &kp P
@@ -275,7 +275,7 @@
             >;
         };
 
-        MacNav {
+        macNav {
             display-name = "MacNav";
             bindings = <
                 &kp N1          &kp N2            &kp N3           &kp N4    &kp N5     &kp N6        &kp N7        &kp N8      &kp N9      &kp N0
@@ -285,7 +285,7 @@
             >;
         };
 
-        MacSym {
+        macSym {
             display-name = "MacSym";
             bindings = <
                 &kp EXCL  &kp AT      &kp HASH   &kp DLLR   &kp PRCNT    &kp CARET  &kp AMPS  &kp STAR  &kp LPAR  &kp RPAR
@@ -295,7 +295,7 @@
             >;
         };
 
-        MacFunc {
+        macFunc {
             display-name = "MacFunc";
             bindings = <
                 &kp F1  &kp F2   &kp F3   &kp F4  &kp F5       &kp F6         &kp F7     &kp F8     &kp F9       &kp F10
@@ -305,7 +305,7 @@
             >;
         };
 
-        Mouse {
+        mouse {
             display-name = "Mouse";
             bindings = <
                 &kp ESC  &none  &none   &none    &none      &none           &none           &none         &none            &none
@@ -315,7 +315,7 @@
             >;
         };
 
-        System {
+        system {
             display-name = "System";
             bindings = <
                 &studio_unlock  &none  &none  &none    &bt BT_CLR     &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
