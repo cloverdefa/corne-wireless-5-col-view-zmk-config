@@ -144,39 +144,6 @@
                 <&kp ENTER>;
         };
 
-        gf: globe_f {                      // Globe+F
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <15>;
-            tap-ms = <20>;
-            bindings =
-                <&macro_press   &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT>,
-                <&macro_tap     &kp F>,
-                <&macro_release &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT>;
-        };
-
-        gac: globe_opt_c {                 // Globe+Option+C
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <15>;
-            tap-ms = <20>;
-            bindings =
-                <&macro_press   &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>,
-                <&macro_tap     &kp C>,
-                <&macro_release &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>;
-        };
-
-        gaf: globe_opt_f {                 // Globe+Option+F
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <15>;
-            tap-ms = <20>;
-            bindings =
-                <&macro_press   &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>,
-                <&macro_tap     &kp F>,
-                <&macro_release &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>;
-        };
-
         tmx: tmux_prefix {
             compatible = "zmk,behavior-macro-one-param";
             #binding-cells = <1>;
@@ -311,10 +278,10 @@
         MacNav {
             display-name = "MacNav";
             bindings = <
-                &kp N1          &kp N2         &kp N3   &kp N4    &kp N5     &kp N6        &kp N7        &kp N8      &kp N9      &kp N0
-                &kp LG(LS(N4))  &kp LG(SPACE)  &gf      &kp HOME  &kp PG_UP  &kp LEFT      &kp DOWN      &kp UP      &kp RIGHT   &kp LC(TAB)
-                &gh             &gac           &gaf     &kp END   &kp PG_DN  &kp C_VOL_DN  &kp C_VOL_UP  &kp C_PREV  &kp C_NEXT  &kp C_PLAY_PAUSE
-                                               &trans   &trans    &trans     &trans        &trans        &trans
+                &kp N1          &kp N2         &kp N3           &kp N4    &kp N5     &kp N6        &kp N7        &kp N8      &kp N9      &kp N0
+                &kp LG(LS(N4))  &kp LG(SPACE)  &kp LC(LG(F))    &kp HOME  &kp PG_UP  &kp LEFT      &kp DOWN      &kp UP      &kp RIGHT   &kp LC(TAB)
+                &gh             &trans         &kp LC(LA(RET))  &kp END   &kp PG_DN  &kp C_VOL_DN  &kp C_VOL_UP  &kp C_PREV  &kp C_NEXT  &kp C_PLAY_PAUSE
+                                               &trans           &trans    &trans     &trans        &trans        &trans
             >;
         };
 
