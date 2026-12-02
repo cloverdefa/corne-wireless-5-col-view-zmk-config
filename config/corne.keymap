@@ -9,24 +9,6 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 
-// Layers
-
-#define Base       0
-#define Nav        1
-#define Symbols    2
-#define Functions  3
-#define Mac        4
-#define MacNav     5
-#define MacSym     6
-#define MacFunc    7
-#define Mouse      8
-#define System     9
-
-#define GLOBE C_AC_NEXT_KEYBOARD_LAYOUT_SELECT
-
-#define MACRO_WAIT_MS 15
-#define MACRO_TAP_MS  20
-
 / {
     chosen {
       zmk,physical-layout = &foostan_corne_5col_layout;
@@ -36,8 +18,8 @@
         zen: zen_browser {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
                 <&macro_press>,
                 <&kp LWIN>,
@@ -62,8 +44,8 @@
         twin: terminal_windows {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
                 <&macro_press>,
                 <&kp LCTRL>,
@@ -85,8 +67,8 @@
         twinp: terminal_windows_powershell {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
                 <&macro_press>,
                 <&kp LCTRL>,
@@ -108,8 +90,8 @@
         ptr: powertoy_run {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
                 <&macro_press>,
                 <&kp LWIN>,
@@ -126,8 +108,8 @@
         gh: ghostty {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
                 <&macro_press>,
                 <&kp LCMD>,
@@ -152,34 +134,34 @@
         gf: globe_f {                      // Globe+F
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
-                <&macro_press   &kp GLOBE>,
+                <&macro_press   &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT>,
                 <&macro_tap     &kp F>,
-                <&macro_release &kp GLOBE>;
+                <&macro_release &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT>;
         };
 
         gac: globe_opt_c {                 // Globe+Option+C
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
-                <&macro_press   &kp GLOBE &kp LALT>,
+                <&macro_press   &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>,
                 <&macro_tap     &kp C>,
-                <&macro_release &kp GLOBE &kp LALT>;
+                <&macro_release &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>;
         };
 
         gaf: globe_opt_f {                 // Globe+Option+F
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            wait-ms = <MACRO_WAIT_MS>;
-            tap-ms = <MACRO_TAP_MS>;
+            wait-ms = <15>;
+            tap-ms = <20>;
             bindings =
-                <&macro_press   &kp GLOBE &kp LALT>,
+                <&macro_press   &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>,
                 <&macro_tap     &kp F>,
-                <&macro_release &kp GLOBE &kp LALT>;
+                <&macro_release &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT &kp LALT>;
         };
 
         tmx: tmux_prefix {
