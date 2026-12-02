@@ -9,6 +9,19 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 
+// layer
+
+#define Base       0
+#define Nav        1
+#define Symbols    2
+#define Functions  3
+#define Mac        4
+#define MacNav     5
+#define MacSym     6
+#define MacFunc    7
+#define Mouse      8
+#define System     9
+
 / {
     chosen {
       zmk,physical-layout = &foostan_corne_5col_layout;
